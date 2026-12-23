@@ -22,15 +22,15 @@
     "pk": 2,
     "fields": {
         "password": "pbkdf2_sha256$1500000$e0gjc413YKdPyj3RejnEtN$iUIRlolNZoyPVExBE5AnzXVsOG5zRSzqueiB+PsRC7g=",
-        "last_login": null,
+        "last_login": "2026-12-23T04:55:04.826Z",
         "is_superuser": false,
-        "username": "Staff1",
+        "username": "staff1",
         "first_name": "",
         "last_name": "",
         "email": "",
         "is_staff": false,
         "is_active": true,
-        "date_joined": "2026-12-23T04:25:46.346Z",
+        "date_joined": "2026-12-23T04:25:46Z",
         "groups": [],
         "user_permissions": []
     }
@@ -101,6 +101,18 @@
         "created_at": "2026-12-23T04:28:24.677Z",
         "category": 2,
         "reporter": 3
+    }
+},
+{
+    "model": "tickets.ticket",
+    "pk": 4,
+    "fields": {
+        "title": "Printer not printing",
+        "description": "Printer in the admin office does not print",
+        "priority": "High",
+        "created_at": "2026-12-23T04:52:28.408Z",
+        "category": 2,
+        "reporter": 2
     }
 }
 ]

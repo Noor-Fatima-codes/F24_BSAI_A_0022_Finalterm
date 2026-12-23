@@ -13,6 +13,9 @@
             <li><strong>Reporter:</strong> {{ ticket.reporter.username }}</li>
             <li><strong>Created:</strong> {{ ticket.created_at|date:"d M Y" }}</li>
         </ul>
+        {% if user == ticket.reporter %}
+        <a class="btn btn-primary" href="{% url 'ticket_update' ticket.pk %}">Edit</a>
+        {% endif %}
         <a class="btn btn-secondary" href="{% url 'ticket_list' %}">Back to list</a>
     </div>
 </div>
